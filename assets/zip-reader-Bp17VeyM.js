@@ -1,0 +1,1 @@
+export{ZipReader,P as getEntryDataDescriptorLength}from"./zip.js-dFO5-Clw.js";
